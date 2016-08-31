@@ -10,5 +10,5 @@ $ npm install
 ## Run Server
 ```
 $ npm run start
-$browse http://localhost:3000/
+$ browse http://localhost:3000/
 ```
