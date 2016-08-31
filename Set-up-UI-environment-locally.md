@@ -3,8 +3,7 @@ Welcome to the backgammon wiki!
 ```
 $ git@github.com:dezsovarga/backgammon.git
 ```
-## Set up UI app only locally
-
+## Set up UI app locally
 ```
 $ npm run start
 ```
