@@ -7,3 +7,7 @@ $ git@github.com:dezsovarga/backgammon.git
 ```
 $ npm run start
 ```
+## Install dependencies
+```
+$ npm install
+```
